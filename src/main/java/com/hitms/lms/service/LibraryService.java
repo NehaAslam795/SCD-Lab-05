@@ -59,4 +59,10 @@ public class LibraryService {
 
         return memberIds.contains(memberId);
     }
+
+    // Returns the total number of available books.
+public int getAvailableBookCount() {
+    return availableBooks.size();
+}
+
 }
