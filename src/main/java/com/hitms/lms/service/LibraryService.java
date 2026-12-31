@@ -1,3 +1,4 @@
+
 package com.hitms.lms.service;
 
 import java.util.ArrayList;
@@ -42,5 +43,14 @@ public class LibraryService {
     // Displays all available books.
     public void displayAvailableBooks() {
         System.out.println("Available Books: " + availableBooks);
+    }
+
+    // Finds a member by their ID.
+    public boolean findMemberById(String memberId, List<String> memberIds) {
+        if (memberIds == null || memberId == null) {
+            return false;
+        }
+
+        return memberIds.contains(memberId);
     }
 }
