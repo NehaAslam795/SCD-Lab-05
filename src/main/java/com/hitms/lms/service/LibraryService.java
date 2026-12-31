@@ -45,7 +45,13 @@ public class LibraryService {
         System.out.println("Available Books: " + availableBooks);
     }
 
-    // Finds a member by their ID.
+   /**
+ * Finds a member by their ID.
+ *
+ * @param memberId the ID of the member to find
+ * @param memberIds the list of existing member IDs
+ * @return true if the member ID exists, otherwise false
+ */
     public boolean findMemberById(String memberId, List<String> memberIds) {
         if (memberIds == null || memberId == null) {
             return false;
